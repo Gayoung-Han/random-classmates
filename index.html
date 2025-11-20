@@ -58,9 +58,13 @@
 
 
         randomBtn.addEventListener("click", function(){
+            
             let index = Math.floor(Math.random() * randomNameArr.length);
             console.log(randomNameArr[index]);
             answer.textContent = "🇰🇷 " + randomNameArr[index] + " 🇰🇵";
+            randomBtn.disabled = true;
+            randomBtn.innerHTML = "you stick to one name"
+            
         })
 
     </script>

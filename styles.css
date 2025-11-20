@@ -1,0 +1,61 @@
+ body {
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f7f7;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* 모바일 중심 width */
+  .container {
+    width: clamp(280px, 90vw, 500px);
+    margin-top: 60px;
+    text-align: center;
+  }
+
+  /* h1 애니메이션 */
+  h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    animation: fadeSlide 1.2s ease-out forwards;
+    opacity: 0;
+  }
+
+  @keyframes fadeSlide {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .answer {
+    margin: 40px 0;
+    font-size: 2rem;
+    font-weight: 600;
+    min-height: 40px;
+    color: #444;
+  }
+
+  button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: #4b7bec;
+    color: white;
+    width: 100%;
+    max-width: 260px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  button:active {
+    transform: scale(0.96);
+    background: #3867d6;
+  }

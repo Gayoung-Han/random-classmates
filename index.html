@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>한국말 겨루기</title>
+</head>
+<body>
+    <div class="container">
+         <h1>You should guess a random class mate's name in Hangul</h1>
+    <div class="answer"></div>
+    <button>Guess my name</button>
+
+    </div>
+   
+    <script>
+        const randomBtn = document.querySelector('button');
+        const answer = document.querySelector('.answer');
+
+        const randomNameArr = [  "알로나",
+  "안나",
+  "아르나스",
+  "비비",
+  "보기",
+  "바바라",
+  "키프로노",
+  "테오필",
+  "에밀",
+  "에밀리아",
+  "이만",
+  "이바나",
+  "요하나",
+  "요세피네",
+  "줄리아",
+  "카렐",
+  "카테리나",
+  "카트리나",
+  "마그다",
+  "마그달레나",
+  "마르타",
+  "마르티나",
+  "마이클",
+  "네유",
+  "오마르",
+  "페타",
+  "마야",
+  "라즈반",
+  "샨도어",
+  "빅토리아",
+  "빅토르",
+  "가브리엘라",
+  "플로렌시아",
+  "자니나",
+  "니콜라",
+  "로렛",
+  "마들렌"]
+
+
+        randomBtn.addEventListener("click", function(){
+            let index = Math.floor(Math.random() * randomNameArr.length);
+            console.log(randomNameArr[index]);
+            answer.textContent = "🇰🇷 " + randomNameArr[index] + " 🇰🇵";
+        })
+
+    </script>
+</body>
+</html>
